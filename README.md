@@ -1,4 +1,5 @@
 # Windows, Linux & Network Infrastructure
+- [Windows Server Installation and Initial Configuration](Windows%20Server/01-Server-Installation/README.md)
 
 ## Overview
 
