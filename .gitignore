@@ -1,0 +1,38 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.old
+
+# Backup and archive files
+*.zip
+*.7z
+*.rar
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+credentials.*
+secrets.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Private configuration and exports
+private/
+backups/
