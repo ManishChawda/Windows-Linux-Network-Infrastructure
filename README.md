@@ -11,7 +11,7 @@ The objective is to document practical infrastructure administration knowledge, 
 ### 1. Windows Server Administration
 
 - [Windows Server Installation and Initial Configuration](Windows%20Server/01-Server-Installation/README.md)
-- Active Directory Domain Services (AD DS)
+- [Active Directory Domain Services (AD DS)](Windows%20Server/02-Active-Directory/README.md)
 - DNS and DHCP Server
 - Group Policy Management
 - File Server and Storage Services
