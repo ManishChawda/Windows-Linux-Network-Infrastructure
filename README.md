@@ -13,7 +13,7 @@ The objective is to document practical infrastructure administration knowledge, 
 - [Windows Server Installation and Initial Configuration](Windows%20Server/01-Server-Installation/README.md)
 - [Active Directory Domain Services (AD DS)](Windows%20Server/02-Active-Directory/README.md)
 - [DNS Server Configuration and Management](Windows%20Server/03-DNS-Server/README.md)
-- [Group Policy Management](Windows%20Server/04-Group-Policy-Management/README.md)
+- [Group Policy Management](Windows%20Server/04-GPO-Policy-Management/README.md)
 - File Server and Storage Services
 - User and Group Administration
 - Windows Server Security and Troubleshooting
